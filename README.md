@@ -1,2 +1,2 @@
-# -cole-IA-TOGO
+# -Ecole-IA-TOGO
 Pour des recherches 
